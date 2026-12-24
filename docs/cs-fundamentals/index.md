@@ -28,7 +28,7 @@ hide:
       <li class="is-done"><a href="/cs-fundamentals/cs50/week-1/">C</a></li>
       <li class="is-done"><a href="/cs-fundamentals/cs50/week-2/">Arrays</a></li>
       <li class="is-done"><a href="/cs-fundamentals/cs50/week-3/">Algorithms</a></li>
-      <li class="is-current">Memory</li>
+      <li class="is-current">Memory · back after Feb 7</li>
     </ul>
     <details class="track-panel__all">
       <summary><span class="track-panel__show">Show all 10 weeks <span>(+5)</span></span><span class="track-panel__hide">Show less</span></summary>
